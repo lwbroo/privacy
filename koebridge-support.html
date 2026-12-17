@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日文譯下下 — 技術支援與常見問題 | Support & FAQ | サポート</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --card: #ffffff;
+      --text: #1c1c1e;
+      --muted: #5c5c66;
+      --accent: #c83e37;
+      --border: #e5e5ea;
+      --pill: #f4f4f6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111216;
+        --card: #1c1d22;
+        --text: #f2f2f7;
+        --muted: #a1a1aa;
+        --accent: #f0655d;
+        --border: #2c2d35;
+        --pill: #262730;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Hiragino Sans", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.7rem;
+      line-height: 1.3;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+    nav {
+      display: flex;
+      gap: 12px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    section {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+    section:first-of-type {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin: 0 0 12px;
+      color: var(--accent);
+    }
+    .faq-item {
+      background: var(--pill);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+    .faq-item strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+    a { color: var(--accent); }
+    footer {
+      max-width: 760px;
+      margin: 20px auto 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>日文譯下下 技術支援與常見問題</h1>
+      <p class="meta">繁體中文 ↔ 日文即時語音翻譯 | Support & FAQ</p>
+      <nav>
+        <a href="#zh-hant">繁體中文</a>
+        <a href="#en">English</a>
+        <a href="#ja">日本語</a>
+        <a href="./koebridge.html">隱私權政策 / Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section id="zh-hant">
+      <h2>繁體中文常見問題</h2>
+
+      <div class="faq-item">
+        <strong>Q1：需要付費或設定 API Key 才能使用嗎？</strong>
+        不需要！日文譯下下 內建 Apple 原生本機語音辨識與翻譯，完全免費且免註冊即可使用。僅在您想體驗雲端 Gemini Live 模式時，才需要自行於設定頁輸入個人 API Key。
+      </div>
+
+      <div class="faq-item">
+        <strong>Q2：為什麼第一次使用或離線時翻譯沒有回應？</strong>
+        首次使用 Apple 翻譯時，iOS 會提示下載「繁體中文」與「日文」離線語言套件。建議出發日本前，在 Wi-Fi 環境下開啟 App 測試一次中翻日與日翻中，完成套件下載後即可於地鐵或飛航模式下流暢使用。
+      </div>
+
+      <div class="faq-item">
+        <strong>Q3：看日本電視或聽現場廣播，要用哪一個模式？</strong>
+        請切換到「聽日文」連續字幕模式！該模式預設鎖定「日→中」、關閉朗讀避免干擾，並持續收音即時顯示雙語字幕。將手機橫放還可啟用 16:9 上下分屏。
+      </div>
+
+      <div class="faq-item">
+        <strong>Q4：無法收音或沒有聲音怎麼辦？</strong>
+        請前往 iPhone 的「設定 → 隱私權與安全性」確認已允許 日文譯下下 使用「麥克風」與「語音辨識」，並確認未開啟靜音開關或已開啟 App 內朗讀按鈕。
+      </div>
+
+      <p>需要協助或有功能建議？歡迎聯絡 lwbro.studio：<a href="mailto:lwbro@me.com">lwbro@me.com</a></p>
+    </section>
+
+    <section id="en">
+      <h2>English FAQ & Support</h2>
+
+      <div class="faq-item">
+        <strong>Do I need an API key to use 日文譯下下?</strong>
+        No. 日文譯下下 works out of the box for free using Apple's on-device Speech and Translation frameworks. Adding a personal Gemini API key in Settings is completely optional.
+      </div>
+
+      <div class="faq-item">
+        <strong>How do I prepare for offline use before my trip?</strong>
+        While connected to Wi-Fi, run one Chinese-to-Japanese and one Japanese-to-Chinese translation inside the app so iOS downloads both Apple Translation language packs to your iPhone.
+      </div>
+
+      <div class="faq-item">
+        <strong>Which mode works best for Japanese TV or announcements?</strong>
+        Switch to Continuous Subtitle mode ("聽日文"). It locks the direction to Japanese → Traditional Chinese, mutes speech output by default to avoid echo, and streams continuous bilingual subtitles.
+      </div>
+
+      <p>Need help or want to share feedback? Email lwbro.studio at <a href="mailto:lwbro@me.com">lwbro@me.com</a>.</p>
+    </section>
+
+    <section id="ja">
+      <h2>日本語サポート・よくある質問</h2>
+
+      <div class="faq-item">
+        <strong>API キーやアカウント登録は必要ですか？</strong>
+        いいえ。Apple 標準のオンデバイス音声認識・翻訳により、アカウント登録や API キーなしでそのまま無料でご利用いただけます。
+      </div>
+
+      <div class="faq-item">
+        <strong>オフラインで使うための準備はありますか？</strong>
+        事前に Wi-Fi 環境で一度「中→日」と「日→中」の翻訳をお試しいただき、iOS の言語パックをダウンロードしておくと、地下鉄や機内でもご利用いただけます。
+      </div>
+
+      <p>不具合の報告やご要望は <a href="mailto:lwbro@me.com">lwbro@me.com</a> （lwbro.studio）までお気軽にご連絡ください。</p>
+    </section>
+  </main>
+
+  <footer>
+    日文譯下下 · &copy; 2026 lwbro.studio. All rights reserved.
+  </footer>
+</body>
+</html>

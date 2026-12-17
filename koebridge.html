@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>日文譯下下 — 隱私權政策 | Privacy Policy | プライバシーポリシー</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --card: #ffffff;
+      --text: #1c1c1e;
+      --muted: #5c5c66;
+      --accent: #c83e37;
+      --border: #e5e5ea;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #111216;
+        --card: #1c1d22;
+        --text: #f2f2f7;
+        --muted: #a1a1aa;
+        --accent: #f0655d;
+        --border: #2c2d35;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Hiragino Sans", "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.7rem;
+      line-height: 1.3;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+    nav {
+      display: flex;
+      gap: 12px;
+      margin-top: 14px;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    section {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+    section:first-of-type {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin: 0 0 12px;
+      color: var(--accent);
+    }
+    h3 {
+      font-size: 1.02rem;
+      margin: 18px 0 6px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    footer {
+      max-width: 760px;
+      margin: 20px auto 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>日文譯下下 隱私權政策</h1>
+      <p class="meta">最後更新日期 Last Updated：2026-12-17</p>
+      <nav>
+        <a href="#zh-hant">繁體中文</a>
+        <a href="#en">English</a>
+        <a href="#ja">日本語</a>
+        <a href="./koebridge-support.html">技術支援 / Support</a>
+      </nav>
+    </header>
+
+    <section id="zh-hant">
+      <h2>繁體中文（台灣）</h2>
+      <p>感謝您使用 <strong>日文譯下下</strong>。我們高度重視您的個人隱私，本應用程式採「隱私優先、無帳號、無廣告」設計原則，不收集、不販售、也不追蹤您的個人資料。</p>
+
+      <h3>1. 我們收集哪些資料？</h3>
+      <p><strong>開發者 lwbro.studio 不收集任何個人資料。</strong>本應用程式未內建任何第三方分析 SDK、廣告 SDK 或跨 App 追蹤器，也不設立開發者後端伺服器來接收您的語音或文字內容。</p>
+
+      <h3>2. 語音與翻譯資料的處理方式</h3>
+      <ul>
+        <li><strong>預設 Apple 本機模式</strong>：語音辨識、翻譯與語音朗讀皆由 iOS 系統的 Apple Speech、Apple Translation 與 AVSpeechSynthesizer 框架處理。下載離線語言套件後，整個翻譯流程皆於您的裝置端本機完成。</li>
+        <li><strong>選用雲端模式（使用者自帶 Gemini API Key）</strong>：僅當您主動在進階設定中填入個人 Google Gemini API 金鑰並啟用雲端模式時，App 才會將即時語音串流透過加密連線直接傳送至 Google Gemini API 進行翻譯。您的 API 金鑰僅安全加密儲存於您裝置的 iOS Keychain 中，開發者無法存取。此模式下的資料處理受 Google 隱私權政策與 Gemini API 條款規範。</li>
+      </ul>
+
+      <h3>3. 本機儲存與權限用途</h3>
+      <ul>
+        <li><strong>麥克風與語音辨識權限</strong>：僅於您主動點擊錄音／翻譯按鈕時啟用，用於即時雙語口譯，不會在背景偷偷錄音。</li>
+        <li><strong>本機資料儲存</strong>：您的翻譯歷史紀錄與收藏句皆儲存於您的 iPhone 本機（SwiftData），語速與畫面設定儲存於本機 UserDefaults。您可以隨時在 App 內一鍵清除對話紀錄或解除安裝以完整刪除資料。</li>
+      </ul>
+
+      <h3>4. 聯絡我們</h3>
+      <p>如對本隱私權政策有任何疑問，請寄信至：<a href="mailto:lwbro@me.com">lwbro@me.com</a></p>
+    </section>
+
+    <section id="en">
+      <h2>English</h2>
+      <p>Thank you for using <strong>日文譯下下</strong>. We are committed to protecting your privacy. The app requires no account registration, contains no ads or third-party tracking SDKs, and does not collect your personal data.</p>
+
+      <h3>1. Data Collection</h3>
+      <p><strong>lwbro.studio does not collect, store, or sell any personal data.</strong> 日文譯下下 does not operate developer-owned backend servers to receive or log your conversations.</p>
+
+      <h3>2. How Voice and Translation Data Are Processed</h3>
+      <ul>
+        <li><strong>Default Apple On-Device Mode</strong>: Speech recognition, translation, and speech synthesis are performed using Apple's native Speech, Translation, and AVSpeechSynthesizer frameworks. Once language packs are downloaded, translation runs locally on your iPhone.</li>
+        <li><strong>Optional Cloud Mode (Bring Your Own Gemini API Key)</strong>: Only if you explicitly enter your own Google Gemini API key in Settings and enable Cloud mode will audio streams be transmitted directly over encrypted HTTPS/WSS to Google's Gemini API under your own Google account. Your API key is stored locally in the iOS Keychain and is never shared with the developer.</li>
+      </ul>
+
+      <h3>3. Device Permissions & Local Storage</h3>
+      <ul>
+        <li><strong>Microphone & Speech Recognition</strong>: Used strictly while an interpretation session is active.</li>
+        <li><strong>Local Storage</strong>: Recent transcript history, starred phrases, and preferences (such as speech speed) remain exclusively on your device and can be cleared at any time inside the app.</li>
+      </ul>
+
+      <h3>4. Contact</h3>
+      <p>If you have any questions regarding this Privacy Policy, please contact us at: <a href="mailto:lwbro@me.com">lwbro@me.com</a></p>
+    </section>
+
+    <section id="ja">
+      <h2>日本語</h2>
+      <p><strong>日文譯下下</strong> をご利用いただきありがとうございます。本アプリはアカウント登録不要・広告なし・トラッキングなしで設計されており、開発者がお客様の個人情報を収集することはありません。</p>
+
+      <h3>1. 個人情報の収集について</h3>
+      <p>開発者の lwbro.studio はお客様の音声データ、翻訳履歴、またはその他の個人情報を一切収集・保存・第三者提供しません。外部の解析ツールや広告 SDK も組み込んでいません。</p>
+
+      <h3>2. 音声および翻訳データの処理</h3>
+      <ul>
+        <li><strong>標準（Apple オンデバイスモード）</strong>：音声認識・翻訳・読み上げは Apple 標準の Speech / Translation / AVSpeechSynthesizer を使用し、言語パックのダウンロード後は端末内で処理されます。</li>
+        <li><strong>任意クラウドモード（ご自身の Gemini API キーを使用）</strong>：お客様が設定画面でご自身の Google Gemini API キーを入力し、クラウドモードを有効にした場合のみ、暗号化通信を通じて直接 Google Gemini API へ音声ストリームが送信されます。API キーは端末内の iOS Keychain に安全に保存され、開発者がアクセスすることはありません。</li>
+      </ul>
+
+      <h3>3. 権限と端末内データ</h3>
+      <ul>
+        <li><strong>マイク・音声認識の権限</strong>：翻訳セッションの実行中にのみ使用します。</li>
+        <li><strong>端末内保存</strong>：会話履歴・お気に入り・読み上げ速度などの設定はすべてお客様の iPhone 内にのみ保存され、アプリ内からいつでも消去できます。</li>
+      </ul>
+
+      <h3>4. お問い合わせ</h3>
+      <p>本プライバシーポリシーに関するお問い合わせは <a href="mailto:lwbro@me.com">lwbro@me.com</a> までご連絡ください。</p>
+    </section>
+  </main>
+
+  <footer>
+    日文譯下下 · &copy; 2026 lwbro.studio. All rights reserved.
+  </footer>
+</body>
+</html>
